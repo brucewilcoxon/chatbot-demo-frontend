@@ -1,0 +1,28 @@
+.quickReplies {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.quickReplyButton {
+  padding: 10px 16px;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+  transition: all 0.2s;
+  color: #333;
+}
+
+.quickReplyButton:hover {
+  background: #e0e0e0;
+  border-color: #667eea;
+  transform: translateX(4px);
+}
+
+.quickReplyButton:active {
+  transform: translateX(2px);
+}
